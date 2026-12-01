@@ -4,10 +4,21 @@
 // admin defaults on `body` — Mantine components use their own classes
 // with explicit styling, so they keep their look inside `#mantine-ui-root`.
 body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell,
-    'Helvetica Neue', sans-serif;
-  font-size: 13px;
-  line-height: 1.4em;
-  color: #3c434a;
-  background-color: #f0f0f1;
+	font-family:
+		-apple-system,
+		BlinkMacSystemFont,
+		"Segoe UI",
+		Roboto,
+		Oxygen-Sans,
+		Ubuntu,
+		Cantarell,
+		"Helvetica Neue",
+		sans-serif;
+	font-size: 13px;
+
+	/* WP admin's own body line-height, restored as is. */
+	/* stylelint-disable-next-line declaration-property-unit-allowed-list */
+	line-height: 1.4em;
+	color: #3c434a;
+	background-color: #f0f0f1;
 }
